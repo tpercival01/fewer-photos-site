@@ -261,3 +261,9 @@ summary:focus-visible {
     animation-iteration-count: 1 !important;
   }
 }
+
+/* Percival Studio responsive refinement */
+:root{--content-width:1800px;--page-padding:clamp(16px,3.5vw,64px)}
+body{background:radial-gradient(ellipse at 8% 0%,rgba(135,174,115,.21),transparent 42rem),radial-gradient(ellipse at 95% 20%,rgba(217,130,130,.17),transparent 40rem),var(--colour-background)}
+header nav,footer nav{flex-wrap:wrap}header nav a,footer nav a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:42rem){header,footer{flex-wrap:wrap;gap:.5rem}}
