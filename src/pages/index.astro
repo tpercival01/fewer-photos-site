@@ -446,4 +446,14 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       grid-template-columns: 1fr;
     }
   }
+
+/* Percival Studio responsive refinement */
+.section-heading{text-align:center;margin-inline:auto}.section-heading h2{margin-inline:auto;max-width:24ch}
+.benefit-grid article{background:radial-gradient(ellipse at 100% 0%,rgba(135,174,115,.2),transparent 65%),var(--colour-surface);min-height:0}
+.benefit-grid article:nth-child(2){background:radial-gradient(ellipse at 100% 0%,rgba(217,130,130,.18),transparent 65%),var(--colour-surface)}
+.benefit-grid article>span{margin-bottom:clamp(1.5rem,4vw,4rem)}
+.phone-scene{background:radial-gradient(ellipse at center,rgba(135,174,115,.2),transparent 70%);isolation:isolate}
+.stamp-one{right:0}.stamp-two{left:0}
+@media(max-width:56rem){.hero-copy{text-align:center;margin-inline:auto}.hero-copy h1,.introduction{margin-inline:auto}.actions,.assurances{justify-content:center}.hero{min-height:0}}
+@media(min-width:42.01rem) and (max-width:56rem){.benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
